@@ -1,0 +1,25 @@
+.post-container {
+    background-color: rgb(26, 26, 26);
+    padding: 2em;
+    border-radius: 25px;
+    text-align: start;
+    margin: 0.7em 0 0.7em 0;
+}
+
+.post-container .title {
+    border: 1px solid rgb(172, 172, 172);
+    border-width: 0 0 1px 0;
+    padding-bottom: 1em;
+    font-size: 1.3em;
+    display: flex;
+}
+
+.post-container .content {
+    margin-top: 1em;
+    display: flex;
+}
+
+.post-container .title textarea, 
+.post-container .content textarea {
+    flex: 1;
+}
